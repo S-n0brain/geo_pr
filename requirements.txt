@@ -1,0 +1,5 @@
+streamlit==1.68.0
+streamlit-folium==0.28.1
+folium==1.0.0
+branca==0.8.2
+shapely>=2.0
